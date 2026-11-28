@@ -1,13 +1,13 @@
-# ⚡ ChargeWise
+# ⚡ ChargeWise  
 ### EV Battery & Charging Intelligence Platform
 
-ChargeWise is an intelligent EV companion platform that helps electric vehicle drivers make smarter charging decisions through battery insights, charging cost estimation, charging time prediction, and charging station discovery.
+ChargeWise is an intelligent EV companion platform that helps electric-vehicle drivers make smarter charging decisions through battery insights, charging-cost estimation, charging-time prediction, and charging-station discovery.
 
----
+***
 
 ## 🚀 Features
 
-- **Battery Intelligence** – Battery condition insights based on State of Charge (SOC), temperature, and battery health.
+- **Battery Intelligence** – Battery-condition insights based on State of Charge (SOC), temperature, and battery health.
 - **Smart Charging Planner** – Estimates energy required, charging cost, and charging duration.
 - **Charging Taper Awareness** – Accounts for slower charging beyond 80% SOC.
 - **Temperature Awareness** – Adjusts charging estimates based on temperature.
@@ -16,9 +16,9 @@ ChargeWise is an intelligent EV companion platform that helps electric vehicle d
 - **REST API** – FastAPI-powered backend.
 - **Security** – Input validation, security headers, and configuration-based controls.
 
-> Station information and availability are demo data, not live charging network data.
+> Station information and availability are demo data, not live charging-network data.
 
----
+***
 
 ## 🛠️ Technology Stack
 
@@ -33,10 +33,11 @@ ChargeWise is an intelligent EV companion platform that helps electric vehicle d
 | Testing | Pytest |
 | Server | Uvicorn |
 
----
+***
 
 ## 📂 Project Structure
 
+```text
 ├── app/
 │   ├── main.py
 │   ├── config.py
@@ -56,7 +57,9 @@ ChargeWise is an intelligent EV companion platform that helps electric vehicle d
 ├── requirements.txt
 ├── .env.example
 └── README.md
+```
 
+***
 
 ## ⚙️ Installation
 
@@ -101,11 +104,11 @@ python -m uvicorn app.main:app --reload
 
 Open:
 
-- Dashboard: http://127.0.0.1:8000/
-- API documentation: http://127.0.0.1:8000/docs
-- Health endpoint: http://127.0.0.1:8000/api/health/
+- Dashboard: [http://127.0.0.1:8000/](http://127.0.0.1:8000/)
+- API documentation: [http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs)
+- Health endpoint: [http://127.0.0.1:8000/api/health/](http://127.0.0.1:8000/api/health/)
 
----
+***
 
 ## 🔌 API Endpoints
 
@@ -114,12 +117,12 @@ Open:
 | GET | `/` | ChargeWise dashboard |
 | GET | `/api/health/` | Health check |
 | GET | `/api/dashboard/` | Dashboard data |
-| GET | `/api/stations/` | Charging station search |
+| GET | `/api/stations/` | Charging-station search |
 | GET | `/api/stations/types` | Connector types |
 | POST | `/api/planner/estimate` | Charging estimate |
 | POST | `/api/insights/` | Battery insights |
 
----
+***
 
 ## 🧮 Charging Calculation
 
@@ -129,24 +132,24 @@ ChargeWise estimates:
 - Charging losses
 - Charging cost
 - Estimated charging duration
-- Charging speed adjustment based on temperature
+- Charging-speed adjustment based on temperature
 - Charging taper above 80% SOC
 
 Estimates are approximations. Actual charging behavior depends on the vehicle, battery management system, charger, battery temperature, and environmental conditions.
 
----
+***
 
 ## 🔒 Security Considerations
 
 - Environment-based configuration
 - Input validation
 - HTTP security headers
-- Rate limiting module
+- Rate-limiting module
 - Validation of charging parameters
 
 Security components should be integrated and tested before production deployment. The current hackathon version is a prototype and is not intended to handle sensitive user data.
 
----
+***
 
 ## 🧪 Testing
 
@@ -156,25 +159,25 @@ Run the automated test suite:
 pytest -v
 ```
 
----
+***
 
 ## 🗺️ Roadmap
 
-- Live charging station integration
+- Live charging-station integration
 - Real-time charger availability
 - Vehicle-specific battery profiles
-- Charging route optimization
+- Charging-route optimization
 - User accounts and saved vehicles
-- Battery degradation tracking
+- Battery-degradation tracking
 - AI-powered charging recommendations
 
----
+***
 
 ## ⚠️ Disclaimer
 
-ChargeWise is a prototype designed for demonstration and educational purposes. Battery insights and charging estimates are not professional diagnostics. Charging station data may be simulated.
+ChargeWise is a prototype designed for demonstration and educational purposes. Battery insights and charging estimates are not professional diagnostics. Charging-station data may be simulated.
 
----
+***
 
 ## 👥 Project
 
